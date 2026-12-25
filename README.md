@@ -1,20 +1,15 @@
 <p align="center"><img src="vale.svg" width="100%" alt="Vale Hub — Parties, voice and mini-games"></p>
 
-<p align="center"><strong>Warcraft III Classic · The Frozen Throne 1.26a &nbsp; / &nbsp; Vale Hub 3.06</strong></p>
-<p align="center">Invite friends, vote on your next map and talk to your party without leaving the game.</p>
+> [!CAUTION]
+> **Vale Hub 3.06 has been withdrawn. Do not run or share ValeSetup.exe.**
+>
+> Microsoft Defender flagged the installer as `Program:Win32/Contebrew.A!ml`. The cause has not been confirmed. Do not disable antivirus protection, add an exclusion or restore the file from quarantine.
+>
+> If you already ran the installer, stop using this build and run a full scan with updated security software. The checksum and signature identify the withdrawn file and do not establish that it is safe.
 
-<p align="center"><a href="https://github.com/ikosik/Vale-Hub/releases/latest/download/ValeSetup.exe"><img src="download.svg" width="460" alt="Download Vale Hub for Windows"></a></p>
-<p align="center"><a href="https://github.com/ikosik/Vale-Hub/releases/latest/download/ValeSetup.exe"><strong>ValeSetup.exe</strong></a> &nbsp; · &nbsp; <a href="https://github.com/ikosik/Vale-Hub/releases/latest">Release notes &amp; SHA-256</a> &nbsp; · &nbsp; <a href="#quick-start">Quick start</a></p>
+[Withdrawal notice](https://github.com/ikosik/Vale-Hub/releases/tag/v3.06) · **No installer is currently available.**
 
-> **Requires your own copy of Warcraft III TFT 1.26a (build 6401).** The installer creates a separate game folder and leaves your original installation intact.
-
-## Quick start
-
-1. **Install.** Close Warcraft III, run **ValeSetup.exe** and choose **Install and play**. If prompted, select the original `war3.exe`.
-2. **Connect.** Ask everyone to install the same version of Vale Hub and join the same trusted [Tailscale network](https://tailscale.com/download/windows).
-3. **Play.** Open **Party** from the main menu, invite your friends and pick a map. Next time, use the **Vale Hub 3.06** desktop shortcut.
-
-## Inside the hub
+## Features of the withdrawn build
 
 | Feature | What you can do |
 | --- | --- |
@@ -37,28 +32,11 @@
 - **Menu animation.** The hub moves with the main menu from the first frame. A cached preview speeds up repeat launches.
 - **Audio balance.** Menu sounds are quieter by default. Adjust their volume separately under **Controls**.
 
-## Keyboard shortcuts
 
-| Shortcut | Action |
-| --- | --- |
-| <kbd>Ctrl</kbd> + <kbd>F8</kbd> | Open or close Vale Hub |
-| <kbd>F8</kbd> | Hold to talk when push-to-talk is enabled |
-| <kbd>Ctrl</kbd> + <kbd>Home</kbd> | Reset camera distance |
-| <kbd>Ctrl</kbd> + <kbd>F11</kbd> | Return to windowed mode |
+## Removal
 
-<details>
-<summary><b>Requirements, installation folder and removal</b></summary>
+If you installed this build, back up personal maps, saves and replays before removing the dedicated `%LOCALAPPDATA%\ValeHubMini` folder and the Vale Hub 3.06 shortcut. Do not launch the game from the affected copy.
 
-- Windows x64, .NET Framework 4.8, Windows Script Host and space for a second game folder.
-- Your own legally installed Warcraft III TFT 1.26a, build 6401. Use only where your license permits local modifications.
-- Install Tailscale separately for private network play. Use trusted devices. Avoid competitive matchmaking and anti-cheat services.
-- The mod uses a separate copy in `%LOCALAPPDATA%\ValeHubMini`. Saves and replays are not imported. Back up your progress from this copy before removing the folder and shortcut.
-- FPSUnlocker and the legacy graphics pack are excluded. The detached signature is separate from Windows publisher verification.
-
-</details>
-
----
-
-**Binary distribution only.** GitHub’s source archives contain this page, artwork and notices. No game files or application source code are included. [Usage terms](LICENSE.txt) · [Third-party notices](NOTICES.md) · [Verification key](release-public.xml)
+[Usage terms](LICENSE.txt) · [Third-party notices](NOTICES.md)
 
 Unofficial community mod. Not affiliated with or endorsed by Blizzard Entertainment or Tailscale.
