@@ -1,15 +1,13 @@
 <p align="center"><img src="vale.svg" width="100%" alt="Vale Hub — Parties, voice and mini-games"></p>
 
-> [!CAUTION]
-> **Vale Hub 3.06 has been withdrawn. Do not run or share ValeSetup.exe.**
->
-> Microsoft Defender flagged the installer as `Program:Win32/Contebrew.A!ml`. The cause has not been confirmed. Do not disable antivirus protection, add an exclusion or restore the file from quarantine.
->
-> If you already ran the installer, stop using this build and run a full scan with updated security software. The checksum and signature identify the withdrawn file and do not establish that it is safe.
+<p align="center"><strong>Warcraft III Classic · The Frozen Throne 1.26a &nbsp; / &nbsp; Vale Hub 3.06</strong></p>
+<p align="center">Invite friends, vote on your next map and talk to your party without leaving the game.</p>
 
-[Withdrawal notice](https://github.com/ikosik/Vale-Hub/releases/tag/v3.06) · **No installer is currently available.**
+> **Download temporarily unavailable — maintenance in progress.**
+>
+> Please do not run previously downloaded installers for 3.06 while the review is pending. [View release status](https://github.com/ikosik/Vale-Hub/releases/tag/v3.06)
 
-## Features of the withdrawn build
+## Features
 
 | Feature | What you can do |
 | --- | --- |
