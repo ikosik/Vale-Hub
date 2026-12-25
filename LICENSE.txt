@@ -1,0 +1,3 @@
+Vale Hub 3.06 - personal, non-commercial use only.
+All rights reserved in the original Vale components. No source license is granted. You may download, install and use the official binary for personal play. Third-party components retain their respective licenses in ValeTools.
+Unofficial LAN mod. Use only with your own lawful installation where its terms allow modification. No game or license key is supplied. No affiliation with Blizzard Entertainment or Tailscale. Use only with trusted peers and avoid online matchmaking or anti-cheat services. The installer creates a modified local copy and desktop shortcut. Software is provided as is, subject to applicable law.
